@@ -697,10 +697,13 @@ dialog[open] {
   font-size: 46px;
   margin: 12px 0 20px;
 }
-.panel p,
+.panel p:not(.paper p),
 .project-link,
 .idea p {
   color: #d6e5f5;
+}
+.panel .paper {
+  line-height: 1.25;
 }
 .panel b,
 .panel strong {
@@ -736,9 +739,13 @@ details {
   border-top: 1px solid var(--line);
 }
 summary {
+  border-radius: 5px;
   color: #b0e6ff;
   font-size: 16px;
   font-weight: 700;
+}
+summary:focus-visible {
+  outline: 2px solid var(--gold);
 }
 .fleet-line {
   font-size: 15px;
@@ -1224,11 +1231,8 @@ summary {
   .panel h2 {
     font-size: 38px;
   }
-  .panel p {
+  .panel p:not(.paper p) {
     font-size: 15px;
-  }
-  .panel .paper p {
-    font-size: 24px;
   }
   .panel .option {
     padding: 11px 4px;
